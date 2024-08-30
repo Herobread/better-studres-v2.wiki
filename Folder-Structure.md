@@ -12,17 +12,17 @@ has generic primitive components
 - ui/ - stores all shadcn/ui components
 - layouts/ - some basic layouts, but I would recommend just using tailwindcss to position elements
 
-## features/
+### features/
 
 contains general features, for example `router`, `fileDownload`, etc.
 
 if you want to add some feature, create new folder here and keep all feature related code in there
 
-## lib/ 
+### lib/ 
 
 utility functions (cn to combine class name and some other thigs that probably should have been built in js)
 
-## pages/
+### pages/
 
 pages that are composed from `features/` and `components/`
 
