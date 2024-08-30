@@ -2,7 +2,6 @@
 
 This folder has assets that are specified by manifest to make extension work
 
-
 ## src/
 
 ### components/
@@ -12,10 +11,6 @@ has generic primitive components
 - typography/
 - ui/ - stores all shadcn/ui components
 - layouts/ - some basic layouts, but I would recommend just using tailwindcss to position elements
-
-## content/
-
-has functions that parse and format initial page content
 
 ## features/
 
